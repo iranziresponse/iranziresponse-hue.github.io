@@ -118,6 +118,8 @@ const structuredData = {
         "https://github.com/iranziresponse",
         "https://www.linkedin.com/in/response-iranzi-428136382",
         "https://x.com/responseiranzi",
+        "https://www.instagram.com/responseiranzi",
+        "https://www.facebook.com/responseiranzi",
       ],
     },
   ],
