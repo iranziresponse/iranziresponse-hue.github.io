@@ -8,7 +8,7 @@ const projects = [
     type: "Local navigation",
     description:
       "Landmark-based directions and boda fare guidance for Zone 1 of Kampala. A focused MVP built around local landmarks rather than road distances.",
-    demo: "https://visit-kla.vercel.app",
+    demo: "https://visitkla.spriteteam.com",
     source: "https://github.com/iranziresponse/VisitKla",
     slides: [
       { src: "/images/visitkla-boda.png", alt: "VisitKla boda rider artwork", caption: "Landmark-first Kampala routes", fit: "contain" },
