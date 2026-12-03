@@ -12,9 +12,9 @@ const poppins = Poppins({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://iranzi.spriteteam.com"),
-  title: "Response Iranzi | Software Engineering Student in Kampala",
+  title: "Response Iranzi | Software Engineer in Kampala",
   description:
-    "Response Iranzi is a software engineering student at Makerere University in Kampala, Uganda, building practical software for student life and everyday work.",
+    "Response Iranzi is a software engineer in Kampala, Uganda, studying at Makerere University and building software that is measured before it is trusted.",
   applicationName: "Response Iranzi Portfolio",
   alternates: {
     canonical: "/",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   },
   keywords: [
     "Response Iranzi",
-    "software engineering student",
+    "software engineer Kampala",
     "Makerere University",
     "Kampala software developer",
     "Orch student productivity app",
@@ -44,8 +44,8 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "/",
-    title: "Response Iranzi | Software Engineering Student in Kampala",
-    description: "Software engineering student at Makerere University building Orch and practical software for student life.",
+    title: "Response Iranzi | Software Engineer in Kampala",
+    description: "I measure systems before I trust them. Builder of Orch and Nuru, studying software engineering at Makerere University.",
     images: [{
       url: "/images/response-portrait.webp",
       alt: "Response Iranzi in a dark suit beside a bright window",
@@ -55,8 +55,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Response Iranzi | Software Engineering Student in Kampala",
-    description: "Makerere University software engineering student building practical software for student life.",
+    title: "Response Iranzi | Software Engineer in Kampala",
+    description: "I measure systems before I trust them. Builder of Orch and Nuru in Kampala.",
     images: ["/images/response-portrait.webp"],
   },
 };
@@ -78,7 +78,7 @@ const structuredData = {
       url: "https://iranzi.spriteteam.com/",
       name: "Response Iranzi",
       description:
-        "Portfolio of Response Iranzi, a software engineering student at Makerere University in Kampala, Uganda.",
+        "Portfolio of Response Iranzi, a software engineer in Kampala, Uganda, studying at Makerere University.",
       inLanguage: "en",
       publisher: { "@id": "https://iranzi.spriteteam.com/#person" },
       image: { "@id": "https://iranzi.spriteteam.com/#portrait" },
@@ -87,7 +87,7 @@ const structuredData = {
       "@type": "WebPage",
       "@id": "https://iranzi.spriteteam.com/#webpage",
       url: "https://iranzi.spriteteam.com/",
-      name: "Response Iranzi | Software Engineering Student in Kampala",
+      name: "Response Iranzi | Software Engineer in Kampala",
       isPartOf: { "@id": "https://iranzi.spriteteam.com/#website" },
       primaryImageOfPage: { "@id": "https://iranzi.spriteteam.com/#portrait" },
       mainEntity: { "@id": "https://iranzi.spriteteam.com/#person" },
@@ -99,7 +99,7 @@ const structuredData = {
       contentUrl: "https://iranzi.spriteteam.com/images/response-portrait.webp",
       width: 952,
       height: 1280,
-      caption: "Response Iranzi, software engineering student at Makerere University",
+      caption: "Response Iranzi, software engineer in Kampala",
     },
     {
       "@type": "Person",
@@ -108,7 +108,7 @@ const structuredData = {
       alternateName: "Iranzi Response",
       url: "https://iranzi.spriteteam.com/",
       image: { "@id": "https://iranzi.spriteteam.com/#portrait" },
-      jobTitle: "Software engineering student",
+      jobTitle: "Software engineer",
       address: {
         "@type": "PostalAddress",
         addressLocality: "Kampala",
@@ -116,7 +116,7 @@ const structuredData = {
       },
       sameAs: [
         "https://github.com/iranziresponse",
-        "https://www.linkedin.com/in/iranzi-response-428136382",
+        "https://www.linkedin.com/in/response-iranzi-428136382",
         "https://x.com/responseiranzi",
       ],
     },

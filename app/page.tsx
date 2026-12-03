@@ -67,7 +67,7 @@ export default function Home() {
                 I turn everyday friction into <span className="hero-title-accent">useful software.</span>
               </h1>
               <p className="hero-lead">
-                I am Response IRANZI, a software engineering student building practical tools for learning, work, and life in Kampala.
+                I am Response IRANZI. I build practical tools for learning, work, and life in Kampala, and I measure them before I trust them.
               </p>
               <div className="hero-actions">
                 <a className="button button-primary" href="https://orch.spriteteam.com">Explore Orch</a>
@@ -85,7 +85,7 @@ export default function Home() {
                   loading="eager"
                 />
               </div>
-              <figcaption>Response IRANZI <span>Software engineering student</span></figcaption>
+              <figcaption>Response IRANZI <span>Software engineer</span></figcaption>
             </figure>
           </div>
         </section>
@@ -195,17 +195,17 @@ export default function Home() {
               <p className="contact-kicker">Contact</p>
               <h2 id="contact-title">Have a project or question?</h2>
             </div>
-            <a className="button button-inverse" href="https://www.linkedin.com/in/iranzi-response-428136382">Message me on LinkedIn</a>
+            <a className="button button-inverse" href="https://www.linkedin.com/in/response-iranzi-428136382">Message me on LinkedIn</a>
           </div>
         </section>
       </main>
       <footer className="site-footer">
         <div className="page-container footer-layout">
           <a className="footer-name" href="#top">Response IRANZI</a>
-          <p>Software engineering student at Makerere University, Kampala.</p>
+          <p>Studying software engineering at Makerere University, Kampala.</p>
           <div className="footer-links">
             <a href="https://github.com/iranziresponse">GitHub</a>
-            <a href="https://www.linkedin.com/in/iranzi-response-428136382">LinkedIn</a>
+            <a href="https://www.linkedin.com/in/response-iranzi-428136382">LinkedIn</a>
             <a className="footer-social-link" href="https://x.com/responseiranzi" aria-label="X profile (@responseiranzi)">
               <svg className="footer-social-icon" viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M18.901 1.153h3.68l-8.04 9.19 9.46 12.504h-7.406l-5.8-7.584-6.636 7.584h-3.68l8.6-9.83L.319 1.153h7.594l5.243 6.93 6.064-6.93zm-1.29 19.49h2.039L6.486 3.24H4.298l13.313 17.403z" />
