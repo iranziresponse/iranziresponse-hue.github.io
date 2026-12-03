@@ -77,8 +77,8 @@ export default function Home() {
             <figure className="portrait-block">
               <div className="portrait-frame">
                 <Image
-                  src="/images/response-portrait.webp"
-                  alt="Response Iranzi in a dark suit beside a bright window"
+                  src="/images/response-iranzi.jpg"
+                  alt="Response Iranzi, software engineer in Kampala"
                   fill
                   sizes="(max-width: 760px) 90vw, (max-width: 1100px) 40vw, 440px"
                   className="portrait-image"

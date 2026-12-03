@@ -47,8 +47,8 @@ export const metadata: Metadata = {
     title: "Response Iranzi | Software Engineer in Kampala",
     description: "I measure systems before I trust them. Builder of Orch and Nuru, studying software engineering at Makerere University.",
     images: [{
-      url: "/images/response-portrait.webp",
-      alt: "Response Iranzi in a dark suit beside a bright window",
+      url: "/images/response-iranzi.jpg",
+      alt: "Response Iranzi, software engineer in Kampala",
       width: 952,
       height: 1280,
     }],
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Response Iranzi | Software Engineer in Kampala",
     description: "I measure systems before I trust them. Builder of Orch and Nuru in Kampala.",
-    images: ["/images/response-portrait.webp"],
+    images: ["/images/response-iranzi.jpg"],
   },
 };
 
@@ -95,8 +95,8 @@ const structuredData = {
     {
       "@type": "ImageObject",
       "@id": "https://iranzi.spriteteam.com/#portrait",
-      url: "https://iranzi.spriteteam.com/images/response-portrait.webp",
-      contentUrl: "https://iranzi.spriteteam.com/images/response-portrait.webp",
+      url: "https://iranzi.spriteteam.com/images/response-iranzi.jpg",
+      contentUrl: "https://iranzi.spriteteam.com/images/response-iranzi.jpg",
       width: 952,
       height: 1280,
       caption: "Response Iranzi, software engineer in Kampala",

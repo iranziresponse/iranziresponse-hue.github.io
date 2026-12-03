@@ -10,7 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 1,
       images: [
-        "https://iranzi.spriteteam.com/images/response-portrait.webp",
+        "https://iranzi.spriteteam.com/images/response-iranzi.jpg",
         "https://iranzi.spriteteam.com/images/response-closeup.webp",
       ],
     },
