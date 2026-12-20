@@ -91,7 +91,7 @@ export function SiteHeader() {
             height={40}
             sizes="40px"
           />
-          <span>Response IRANZI</span>
+          <span>Response Iranzi</span>
         </a>
         <nav className="desktop-nav" aria-label="Main navigation">
           {navigation.map((item) => (

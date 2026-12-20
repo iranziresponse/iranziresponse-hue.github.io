@@ -31,8 +31,8 @@ const projects = [
     name: "Nuru",
     type: "Document workflow",
     description:
-      "An OCR workflow for invoice and statement data with human review. It reports synthetic and real-receipt benchmark results separately, showing how accuracy changes on real documents.",
-    source: "https://github.com/iranziresponse/Nuru",
+      "Turns receipts, invoices and statements into an Excel file on your own machine, highlighting what a person should check. On 150 held-out public receipts (a Malaysian dataset) it got 393 of 450 fields exactly right, and the benchmark can be rerun. Real invoices and statements are not yet measured.",
+    source: "https://github.com/iranziresponse/nuru-extract",
     slides: [
       { src: "/images/nuru-scan.png", alt: "Nuru document scan screen", caption: "Scan a document" },
       { src: "/images/nuru-ledger.png", alt: "Nuru searchable document ledger", caption: "A local document ledger" },
@@ -53,6 +53,41 @@ const projects = [
   },
 ];
 
+const contributions = [
+  {
+    project: "Inspect AI",
+    summary:
+      "Reported a flaky wall-clock assertion in the traceback cache tests. The maintainers accepted the report and merged a deterministic test from another contributor.",
+    links: [
+      { label: "Bug report", href: "https://github.com/UKGovernmentBEIS/inspect_ai/issues/7063" },
+      { label: "Merged fix", href: "https://github.com/UKGovernmentBEIS/inspect_ai/pull/7106" },
+    ],
+  },
+  {
+    project: "uutils coreutils",
+    summary:
+      "Reproduced a tail -f /dev/null failure under SELinux, compared it with GNU coreutils 9.12, and wrote the initial Rust fix. The pull request is open.",
+    links: [
+      { label: "Reproduction", href: "https://github.com/uutils/coreutils/issues/17250#issuecomment-7475248731" },
+      { label: "Pull request", href: "https://github.com/uutils/coreutils/pull/17333" },
+    ],
+  },
+  {
+    project: "Rockcraft (Canonical)",
+    summary:
+      "Added an integration test for a long-build-path console script shebang case. The pull request is open.",
+    links: [{ label: "Pull request", href: "https://github.com/canonical/rockcraft/pull/1498" }],
+  },
+  {
+    project: "inspect-podman",
+    summary:
+      "Wrote a reproduction on rootless Podman and verified that a proposed patch fixed a Compose-file collision in the tested scenario.",
+    links: [
+      { label: "Test results and script", href: "https://github.com/VectorInstitute/inspect-podman/pull/129#issuecomment-7468942946" },
+    ],
+  },
+];
+
 export default function Home() {
   return (
     <>
@@ -67,7 +102,7 @@ export default function Home() {
                 I turn everyday friction into <span className="hero-title-accent">useful software.</span>
               </h1>
               <p className="hero-lead">
-                I am Response IRANZI. I build practical tools for learning, work, and life in Kampala, and I measure them before I trust them.
+                I am Response Iranzi. I build practical tools for learning, work, and life in Kampala, and I measure them before I trust them.
               </p>
               <div className="hero-actions">
                 <a className="button button-primary" href="https://orch.spriteteam.com">Explore Orch</a>
@@ -85,7 +120,7 @@ export default function Home() {
                   loading="eager"
                 />
               </div>
-              <figcaption>Response IRANZI <span>Software engineer</span></figcaption>
+              <figcaption>Response Iranzi <span>Software engineer</span></figcaption>
             </figure>
           </div>
         </section>
@@ -116,6 +151,29 @@ export default function Home() {
                 </article>
               ))}
             </div>
+          </div>
+        </section>
+
+        <section className="oss-section section-space" id="open-source" aria-labelledby="oss-title">
+          <div className="page-container">
+            <div className="section-heading">
+              <p className="section-kicker">Open source</p>
+              <h2 id="oss-title">Reproduce first, then fix.</h2>
+              <p>Contributions to projects I use, with the evidence linked so you can check each one. Status is as of December 2026.</p>
+            </div>
+            <ul className="oss-list">
+              {contributions.map((item) => (
+                <li className="oss-item" key={item.project}>
+                  <h3>{item.project}</h3>
+                  <p>{item.summary}</p>
+                  <p className="oss-links">
+                    {item.links.map((link) => (
+                      <a className="text-link" key={link.href} href={link.href} target="_blank" rel="noreferrer">{link.label}</a>
+                    ))}
+                  </p>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
 
@@ -171,7 +229,7 @@ export default function Home() {
                 />
               </div>
               <figcaption>
-                <span>Response IRANZI</span>
+                <span>Response Iranzi</span>
                 <span>Makerere University · Kampala</span>
               </figcaption>
             </figure>
@@ -193,15 +251,18 @@ export default function Home() {
           <div className="page-container contact-layout">
             <div>
               <p className="contact-kicker">Contact</p>
-              <h2 id="contact-title">Have a project or question?</h2>
+              <h2 id="contact-title">Have a project, role or question?</h2>
             </div>
-            <a className="button button-inverse" href="https://www.linkedin.com/in/response-iranzi-428136382">Message me on LinkedIn</a>
+            <div className="contact-actions">
+              <a className="button button-inverse" href="mailto:iranziresponse@gmail.com">Email me</a>
+              <a className="button button-inverse" href="https://www.linkedin.com/in/response-iranzi-428136382">Message me on LinkedIn</a>
+            </div>
           </div>
         </section>
       </main>
       <footer className="site-footer">
         <div className="page-container footer-layout">
-          <a className="footer-name" href="#top">Response IRANZI</a>
+          <a className="footer-name" href="#top">Response Iranzi</a>
           <p>Studying software engineering at Makerere University, Kampala.</p>
           <div className="footer-links">
             <a href="https://github.com/iranziresponse">GitHub</a>
