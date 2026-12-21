@@ -241,6 +241,9 @@ export default function Home() {
                 Nuru extracts document data for human review and reports its limits on real receipts. Orch organizes files while making moves easy to inspect and undo. Both start from the same question: what should software do when it is unsure?
               </p>
               <p>
+                I work mostly in Python, TypeScript and JavaScript, with SQLite, Docker and GitHub Actions. I write tests and short decision notes so someone else can pick the work up without a call.
+              </p>
+              <p>
                 I am especially interested in practical AI, student tools, and software built for East African users. The demos and public repositories are here so you can inspect the work directly.
               </p>
             </div>
@@ -252,6 +255,9 @@ export default function Home() {
             <div>
               <p className="contact-kicker">Contact</p>
               <h2 id="contact-title">Have a project, role or question?</h2>
+              <p className="contact-note">
+                Open to remote full-stack and backend roles, contracts and internships. I work in UTC+3, which overlaps well with UK and EU hours.
+              </p>
             </div>
             <div className="contact-actions">
               <a className="button button-inverse" href="mailto:iranziresponse@gmail.com">Email me</a>

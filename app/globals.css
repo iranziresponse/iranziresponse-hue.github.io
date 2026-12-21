@@ -1590,3 +1590,11 @@ img {
     }
   }
 }
+
+.contact-note {
+  max-width: 34rem;
+  margin: 1rem 0 0;
+  color: var(--on-contact);
+  opacity: 0.85;
+  line-height: 1.6;
+}
