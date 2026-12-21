@@ -1499,3 +1499,102 @@ img {
   }
 
 }
+
+.oss-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem 3rem;
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.oss-item {
+  border-top: 1px solid var(--line);
+  padding-top: 1rem;
+}
+
+.oss-item h3 {
+  margin: 0 0 0.5rem;
+  color: var(--ink);
+  font-size: 1.15rem;
+}
+
+.oss-item p {
+  margin: 0 0 0.75rem;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.oss-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+}
+
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+@media (max-width: 760px) {
+  .oss-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+.oss-item {
+  transition: border-color 300ms ease;
+}
+
+.oss-item h3 {
+  transition: color 300ms ease;
+}
+
+.oss-item:hover,
+.oss-item:focus-within {
+  border-top-color: var(--accent);
+}
+
+.oss-item:hover h3,
+.oss-item:focus-within h3 {
+  color: var(--accent-text);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .oss-item {
+    transition: border-color 300ms ease, transform 420ms var(--ease-smooth);
+  }
+
+  .oss-item:hover {
+    transform: translateY(-3px);
+  }
+
+  .contact-actions .button {
+    transition: transform 260ms var(--ease-smooth), background-color 240ms ease;
+  }
+
+  .contact-actions .button:hover {
+    transform: translateY(-2px);
+  }
+}
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .oss-item {
+      animation: section-reveal auto both;
+      animation-timing-function: cubic-bezier(0.2, 0.7, 0.25, 1);
+      animation-timeline: view();
+      animation-range: entry 0% entry 60%;
+    }
+  }
+}
+
+.contact-note {
+  max-width: 34rem;
+  margin: 1rem 0 0;
+  color: var(--on-contact);
+  opacity: 0.85;
+  line-height: 1.6;
+}

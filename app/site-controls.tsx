@@ -5,6 +5,7 @@ import { useEffect, useState, useSyncExternalStore } from "react";
 
 const navigation = [
   { href: "#work", label: "Work" },
+  { href: "#open-source", label: "Open source" },
   { href: "#about", label: "About" },
   { href: "#contact", label: "Contact" },
 ];
@@ -91,7 +92,7 @@ export function SiteHeader() {
             height={40}
             sizes="40px"
           />
-          <span>Response IRANZI</span>
+          <span>Response Iranzi</span>
         </a>
         <nav className="desktop-nav" aria-label="Main navigation">
           {navigation.map((item) => (

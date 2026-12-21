@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://iranzi.spriteteam.com"),
   title: "Response Iranzi | Software Engineer in Kampala",
   description:
-    "Response Iranzi is a software engineer in Kampala, Uganda, studying at Makerere University and building software that is measured before it is trusted.",
+    "Response Iranzi, software engineer in Kampala studying at Makerere. Builder of Orch and Nuru, open-source contributor, open to remote full-stack and backend roles.",
   applicationName: "Response Iranzi Portfolio",
   alternates: {
     canonical: "/",
@@ -40,6 +40,8 @@ export const metadata: Metadata = {
     "Kampala software developer",
     "Orch student productivity app",
     "student software projects",
+    "open source contributor",
+    "remote backend developer Uganda",
   ],
   openGraph: {
     type: "website",
@@ -109,6 +111,9 @@ const structuredData = {
       url: "https://iranzi.spriteteam.com/",
       image: { "@id": "https://iranzi.spriteteam.com/#portrait" },
       jobTitle: "Software engineer",
+      email: "mailto:iranziresponse@gmail.com",
+      knowsAbout: ["Python", "TypeScript", "JavaScript", "SQLite", "Docker", "GitHub Actions", "OCR", "Open source software"],
+      affiliation: { "@type": "CollegeOrUniversity", name: "Makerere University" },
       address: {
         "@type": "PostalAddress",
         addressLocality: "Kampala",

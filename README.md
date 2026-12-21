@@ -20,3 +20,7 @@ pnpm build
 ```
 
 The site is a Next.js static export; `pnpm build` generates the static files in `out`. GitHub Actions runs lint, type-check, and build validation.
+
+## Licence
+
+The source code is released under the [MIT License](LICENSE). The portrait photographs, project screenshots and written copy are not covered by it and remain the property of Response Iranzi.
