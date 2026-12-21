@@ -168,7 +168,7 @@ export default function Home() {
                   <p>{item.summary}</p>
                   <p className="oss-links">
                     {item.links.map((link) => (
-                      <a className="text-link" key={link.href} href={link.href} target="_blank" rel="noreferrer">{link.label}</a>
+                      <a className="text-link" key={link.href} href={link.href} target="_blank" rel="noreferrer" aria-label={`${link.label}, ${item.project}`}>{link.label}</a>
                     ))}
                   </p>
                 </li>
@@ -261,6 +261,7 @@ export default function Home() {
             </div>
             <div className="contact-actions">
               <a className="button button-inverse" href="mailto:iranziresponse@gmail.com">Email me</a>
+              <a className="button button-inverse" href="/Response-Iranzi-CV.pdf" download>Download CV</a>
               <a className="button button-inverse" href="https://www.linkedin.com/in/response-iranzi-428136382">Message me on LinkedIn</a>
             </div>
           </div>

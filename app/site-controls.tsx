@@ -5,6 +5,7 @@ import { useEffect, useState, useSyncExternalStore } from "react";
 
 const navigation = [
   { href: "#work", label: "Work" },
+  { href: "#open-source", label: "Open source" },
   { href: "#about", label: "About" },
   { href: "#contact", label: "Contact" },
 ];
